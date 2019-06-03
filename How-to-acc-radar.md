@@ -1,0 +1,3 @@
+`./spider.r 2018-05-16T010000 --ffin_date.format %Y-%m-%dT%H%M%S --date.format %Y-%m-%dT%H%M%S --time_step 30 --time_unit seconds --time_n_prev 121 --config_file test/radar.cfg --ffin_template /home/cristianl/data/proradfiles-xml/yyyy/mm/dd/norway.mos.sri-dbz.noclass-clfilter-vpr-clcorr-block.utm33-1000.yyyymmddThhMMSSZ.nc --frac 0.074`
+
+fraction of valid data is less than 9/121 but more than 8/121. This way we accumulate only if we have all 7.5 min snapshots available.
