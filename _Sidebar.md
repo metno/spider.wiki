@@ -2,3 +2,4 @@
 * [[How-to upscale]]
 * [[How-to latte]]
 * [[How-to acc radar]]
+* [[How-to summary stat]]
