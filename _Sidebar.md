@@ -1,4 +1,4 @@
-* [[specify date and time]]
+* [[Specify date and time]]
 * [[How-to downscale]]
 * [[How-to upscale]]
 * [[How-to latte]]
