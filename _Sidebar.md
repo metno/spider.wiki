@@ -1,6 +1,7 @@
 * [Home](https://github.com/cristianlussana/spider/wiki)
 * [[Specify date and time]]
 * [[How-to use shapefiles]]
+* [[How-to use list of points]]
 * [[How-to downscale]]
 * [[How-to upscale]]
 * [[How-to latte]]
