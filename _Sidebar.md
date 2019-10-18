@@ -1,4 +1,5 @@
 * [[Specify date and time]]
+* [[How-to use shapefiles]]
 * [[How-to downscale]]
 * [[How-to upscale]]
 * [[How-to latte]]
