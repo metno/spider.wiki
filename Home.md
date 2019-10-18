@@ -6,6 +6,7 @@ Post-processing available:
 * upscale to a coarser grid
 * downscale to a finer grid
 * latte - interpolation vertical profile
+* mask out grid points (either with a raster mask or a polygon-shapefile)
 * MET Norway radar: data quality control
 * data quality control
 * MET Norway radar data: convert from equivalent_reflectivity_factor to rain rate (mm/h) 
