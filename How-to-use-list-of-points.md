@@ -30,6 +30,8 @@ The command is:
 $>spider.r 2010-01-01T06 --date2 2010-01-20T06 --ffin_template myPath/myFile_yyyymmdd.nc --config_file example.ini --ffout_summ_stat out.txt 
 `
 
+NOTE: use the command line argument `--ffout_summ_stat_append` to append the output on an existing file.
+
 The example.ini should be something like this:
 
 ```
