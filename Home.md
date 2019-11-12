@@ -1,6 +1,18 @@
-SPIDER is an application to post-process gridded datasets.
+SPIDER (more humbly "spider") is an application to post-process gridded datasets.
 
-Post-processing available:
+Here is what spider can do for you:
+
+| command line flag | description | gridded output by default |
+|-------------------|-------------|---------------------------|
+| time_aggregation | aggregate over time (default) | yes |
+| upscale | upscale to a coarser grid | yes |
+| downscale | downscale to a finer grid | yes |
+| latte | (LATTE) interpoLATion using verTical profilEs | yes |
+| summ_stat | calculate summary statistics | no |
+| verif | verification | only if --ffout is different from "out.nc" |
+
+Post-processing (listed in order of application)
+-------------------------------------------------
 
 * crop a region (--crop xmin xmax ymin ymax)
 * upscale to a coarser grid
@@ -27,5 +39,4 @@ Finally, the gridded output is written (when this is required).
 
 Command line options for I/O
 ----------------------------
-
-* How to specify the time interval to consider
+Work in progress.
