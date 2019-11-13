@@ -32,6 +32,24 @@ Used only for non-gridded output
 * --verif_r. Thresholds specified as a list e.g. "1,2,3". A long sequence can be specified also as e.g. 1,2,...,10 (first, second,..., then the last element). Negative numbers must be specified with "_" instead of "-" (e.g. "_10" stands for -10).
 * --verif_b. Condition type. One of 'below' (< x), 'below=' (<= x), '=within' (<= x <), 'within' (< x <), 'within=' (< x <=), '=within=' (<= x <=), 'above' (> x), or 'above=' (>= x). For threshold plots 'below/above' computes frequency below/above the threshold, and 'within' computes the frequency between consecutive thresholds
 
+Algorithm
+----------
+
+* main time loop
+  * if --verif
+    * NO. easy-peasy
+    * YES. if gridded output is required
+      * NO. write spatially-aggregated verification results on a text file
+      * YES. if verif_metric in
+        * corr, msess, seeps. then store all datasets in memory. Fill in ix_ver (not-NA pair index), mat, mat_ref, npoints, rmaster
+        * mbias, rmse, mae,.... then compute gridpoint-by-gridpoint score online (update mean value). Fill in ix_ver (not-NA pair index), dat, dat_mean, dat_count, rmaster
+* if gridded output is required
+  * NO. then everything has been completed in the main time loop
+  * YES a). if verif_metric in
+    * corr, msess, seeps. compute gridpoint-by-gridpoint score taking into account the time series. Fill dat_mean, dat_cont
+    * rmse, rmsf. sqrt(dat_mean)
+  * YES b). put dat_mean in rmaster and write the gridded dataset on the output file
+
 Notes on scores
 ---------------
 
