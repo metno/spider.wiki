@@ -7,8 +7,9 @@ Deterministic:
 
 | score | description |
 |-------|-------------|
-| corr | Pearson's correlation |
+| corr | Pearson's correlation (or Kendall or Spearman) |
 | msess | mean squared error skill-score |
+| seeps | stable equitable error in probability space |
 | mbias | multiplicative bias |
 | bias | bias |
 | mae | mean absolute error |
