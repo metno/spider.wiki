@@ -10,6 +10,7 @@ Here is what spider can do for you:
 | latte | (LATTE) interpoLATion using verTical profilEs | yes |
 | summ_stat | calculate summary statistics | no |
 | verif | verification | only if --ffout is different from "out.nc" |
+| pam | plot a map | png file |
 
 Post-processing (listed in order of application)
 -------------------------------------------------
