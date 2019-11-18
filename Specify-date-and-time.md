@@ -5,8 +5,14 @@ The timestamp for the output is --date_out (format is --date_out.format). If --d
 
 Ways to specify the time period (examples):
 
-* spider.r 1999-01-01T12 --date2 2021-12-31T10 --date.format "%Y-%m-%dT%H" --time_step 1 --time_unit hours 
-* spider.r 1999-01-01T12 --date2 none --date.format "%Y-%m-%dT%H" --time_step 1 --time_n_prev 12 
-* spider.r 1999-01-01T12 --date2 none --date.format "%Y-%m-%dT%H" --time_step 1 --time_n_succ 12 
-* spider.r none --ffin_date.format "%Y-%m-%dT%H" --time_step 1 --time_n_succ 12 
-* spider.r 1999-01-01T12 --date2 2021-12-31T10 --date.format "%Y-%m-%dT%H" --time_step 1 --time_unit days --date_filter_by_month 1 12 2
+* standard
+  * `spider.r 1999-01-01T12 --date2 2021-12-31T10 --date.format "%Y-%m-%dT%H" --time_step 1 --time_unit hours ... `
+* select just some months within the specified interval
+  * `spider.r 1999-01-01T12 --date2 2021-12-31T10 --date.format "%Y-%m-%dT%H" --time_step 1 --time_unit days --date_filter_by_month 1 12 2 ...`
+* time sequence specified in an alternative way
+  * `spider.r 1999-01-01T12 --date2 none --date.format "%Y-%m-%dT%H" --time_step 1 --time_n_prev 12 ...`
+* time sequence specified in an alternative way again
+  * `spider.r 1999-01-01T12 --date2 none --date.format "%Y-%m-%dT%H" --time_step 1 --time_n_succ 12 ...`
+* read the time sequence from the input file (assuming the user is specifying just one file)
+  * `spider.r none --ffin_date.format "%Y-%m-%dT%H" ...`
+
