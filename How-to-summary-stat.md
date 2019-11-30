@@ -1,3 +1,13 @@
+List of available options
+
+| name | description |
+|------|-------------|
+| list_values | list values in a text file |
+| standard | summary statics such as mean, standard deviation, percentiles ... |
+| freqdist | frequency distribution given thresholds and conditions |
+| wave_nrgx | energy distribution based on spatial scale decomposition through wavelets |
+| ellipsis | thresholding, object recognition, ellipsis matching |
+
 
 Summary statistics (--summ_stat_fun standard)
 ---------------------------------------------
