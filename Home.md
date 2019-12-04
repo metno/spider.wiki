@@ -5,6 +5,7 @@ Here is what spider can do for you:
 | command line flag | description | gridded output by default |
 |-------------------|-------------|---------------------------|
 | time_aggregation | aggregate over time (default) | yes |
+| time_cat | concatenate fields over time | yes |
 | upscale | upscale to a coarser grid | yes |
 | downscale | downscale to a finer grid | yes |
 | latte | (LATTE) interpoLATion using verTical profilEs | yes |
