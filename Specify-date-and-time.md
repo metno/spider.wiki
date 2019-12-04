@@ -13,6 +13,8 @@ Ways to specify the time period (examples):
   * `spider.r 1999-01-01T12 --date2 none --date.format "%Y-%m-%dT%H" --time_step 1 --time_n_prev 12 ...`
 * time sequence specified in an alternative way again
   * `spider.r 1999-01-01T12 --date2 none --date.format "%Y-%m-%dT%H" --time_step 1 --time_n_succ 12 ...`
-* read the time sequence from the input file (assuming the user is specifying just one file)
+* read the time sequence from the input netcdf file (assuming the user is specifying just one file)
   * `spider.r none --ffin_date.format "%Y-%m-%dT%H" ...`
+* read the time sequence from an input text file
+  * `spider.r none --ffin_date.format "%Y-%m-%dT%H"  --ffin_date.file file_with_dates.txt ...`
 
