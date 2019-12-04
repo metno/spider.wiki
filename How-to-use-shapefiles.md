@@ -4,12 +4,30 @@ Command line arguments:
 * polygon_mask. Flag, mask out with polygons is required
 * ffin_polygon_shp. filename for the shapefile with polygons
 * polygon_layer. name of the layer within the shapefile
+* polygon_data_field. name of the data field to use
 * polygon_ids. IDs of the polygons to use
+
+Since a shapefile may include several polygons, the user must select those to use.
+For this purpose, the user must specify the layer, then the data field within that chosen layer, then the identifiers within that chosen data field.
+
+Want to have a look inside the shapefile? Try
+```
+library(rgdal)
+file<-"your_file.shp"
+# view layers and much more
+ogrInfo(file)
+layer<-"your_layer"
+poly<-readOGR(file,layer,stringsAsFactors=F,verbose=F)
+# view fields
+names(poly@data)
+# values
+poly@data$your_field
+```
 
 Example of usage (statistics on frequency distribution):
 
 `
-$>spider.r 2010-01-01T06 --date2 2010-01-20T06 --ffin_template xxxx --config_file example.ini --ffmaster yyyy --ffout_summ_stat out.txt --ffin_varname tx --ffmaster_varname tx --summ_stat_r 1 2 ... 60 --summ_stat_b above --polygon_mask --ffin_polygon_shp shapefile_name.shp --polygon_layer shapefile_layer --polygon_ids 1 2 3
+$>spider.r 2010-01-01T06 --date2 2010-01-20T06 --ffin_template xxxx --config_file example.ini --ffmaster yyyy --ffout_summ_stat out.txt --ffin_varname tx --ffmaster_varname tx --summ_stat_r 1 2 ... 60 --summ_stat_b above --polygon_mask --ffin_polygon_shp shapefile_name.shp --polygon_layer shapefile_layer --polygon_data_field ID --polygon_ids 1 2 3
 `
 
 
