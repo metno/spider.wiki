@@ -9,4 +9,5 @@
 * [[How-to acc radar]]
 * [[How-to summary stat]]
 * [[How-to verification]]
+* [[How-to quantiles]]
 * [[How-to plot]]
