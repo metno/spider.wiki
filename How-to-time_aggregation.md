@@ -12,6 +12,7 @@ Available options, applied on a gridpoint by gridpoint fashion.
 |------|-------------|
 | sum | total sum |
 | mean | mean |
+| precise_mean | similar to 'mean'. Difference is that a temporal interpolation is done before averaging. |
 | max | maximum |
 | min | minimum |
 | count | count occurrences, given a condition |
