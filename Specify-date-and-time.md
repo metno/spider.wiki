@@ -36,5 +36,8 @@ If --date_out is "none" then date1 is used.
 Sometimes it is needed to specify an sequence of time stamps for the output file.
 Examples:
 
+* 12 time steps on the output file, from the December the 12th 2021 10:00 to twelve hour before (or after)
+  * `spider.r ... --date_out 2021-12-31T10 --date_out.format "%Y-%m-%dT%H" --date_out_time_step 1 --date_out_time_unit hours  --date_out_time_n_prev(succ) 12 ... `
+
 
 
