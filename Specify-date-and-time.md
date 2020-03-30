@@ -33,7 +33,7 @@ Specification of the output time stamp(s)
 The timestamp for the output is --date_out (format is --date_out.format).
 If --date_out is "none" then date1 is used.
 
-Sometimes it is needed to specify an sequence of time stamps for the output file.
+Sometimes it is needed to specify an sequence of time stamps for the output file (e.g. _--time_cat_ mode).
 Examples:
 
 * 12 time steps on the output file, from the December the 12th 2021 10:00 to twelve hour before (or after)
