@@ -2,7 +2,7 @@
 Downscale a gridded field from a coarser grid to a finer grid.
 The two grids may have different coordinate reference system, that must be specified through their proj4 strings.
 
-Example: downscale the ERA5 field for January the 1st, 1990 to a higher resolution grid.
+Example: downscale the ERA5 field for January the 1st, 1990 to a higher resolution grid by using bilinear interpolation.
 The ERA5 field is on the file test/eahres_rr_scll0125_19900130.nc (template for the filename is _test/eahres_rr_scll0125_yyyymmdd.nc_).
 The fine grid, or master grid, is stored in the file _test/master.nc_.
 Output file is _out.nc_.
