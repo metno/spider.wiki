@@ -8,7 +8,7 @@ Command line arguments:
 * polygon_ids. IDs of the polygons to use
 
 Since a shapefile may include several polygons, the user must select those to use.
-For this purpose, the user must specify the layer, then the data field within that chosen layer, then the identifiers within that chosen data field.
+For this purpose, the user must specify the _layer_ , then the _data field_ within that chosen layer, then the _identifiers_ within that chosen data field.
 
 Want to have a look inside the shapefile? Try
 ```
