@@ -23,4 +23,3 @@ Special command line arguments:
 
 * --fun_weights. weights used in case of a weighted average is needed.
 * --r an --b. used together with --count and --freq. Specify thresholds (--r) and condition (--b) that defines the event to check for occurrence. --b is one of 'below' (< x), 'below=' (<= x), '=within' (<= x <), 'within' (< x <), 'within=' (< x <=), '=within=' (<= x <=), 'above' (> x), or 'above=' (>= x). --r are one or two values (in case of --b is 'within').
-* --precise_mean. aggregation is a gridpoint by gridpoint average. Diffrence to mean is that a temporal interpolation is done before averaging.
