@@ -6,6 +6,7 @@
 * [[How-to upscale]]
 * [[How-to latte]]
 * [[How-to time_aggregation]]
+* [[How-to time_cat]]
 * [[How-to acc radar]]
 * [[How-to summary stat]]
 * [[How-to verification]]
