@@ -24,7 +24,7 @@ Ways to specify the time period (examples):
 * read the time sequence from an input text file
   * `spider.r none --ffin_date.format "%Y-%m-%dT%H"  --ffin_date.file file_with_dates.txt ...`
 * case of one time step per file, then specify a time sequence to build up the file names but ignore the timestamp in the file:
-  * `spider.r 1999-01-01T12 --date2 2021-12-31T10 --date.format "%Y-%m-%dT%H" --time_step 1 --time_unit hours --one_timestep_for_file...`
+  * `spider.r 1999-01-01T12 --date2 2021-12-31T10 --date.format "%Y-%m-%dT%H" --time_step 1 --time_unit hours --one_timestep_for_file ...`
 
 
 Specification of the output time stamp(s)
@@ -38,6 +38,8 @@ Examples:
 
 * 12 time steps on the output file, from the December the 12th 2021 10:00 to twelve hour before (or after)
   * `spider.r ... --date_out 2021-12-31T10 --date_out.format "%Y-%m-%dT%H" --date_out_time_step 1 --date_out_time_unit hours  --date_out_time_n_prev(succ) 12 ... `
+* same as the previous point, but with a time bounds:
+  * `spider.r ... --date_out 2021-12-31T10 --date_out.format "%Y-%m-%dT%H" --date_out_time_step 1 --date_out_time_unit hours  --date_out_time_n_prev 12 --time_bnds_string "_12 hours" ... `
 
 
 
