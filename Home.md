@@ -9,6 +9,7 @@ Here is what spider can do for you:
 | upscale | upscale to a coarser grid | yes |
 | downscale | downscale to a finer grid | yes |
 | latte | (LATTE) interpoLATion using verTical profilEs | yes |
+| latte_express | LATTE - alternative | yes |
 | summ_stat | calculate summary statistics | no |
 | verif | verification | only if --ffout is different from "out.nc" |
 | pam | plot a map | png file |
