@@ -12,3 +12,5 @@
 * [[How-to verification]]
 * [[How-to quantiles]]
 * [[How-to plot]]
+* [[How-to gridclimind]]
+* [[How-to temporal_trends]]
