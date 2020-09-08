@@ -12,6 +12,8 @@ Here is what spider can do for you:
 | latte_express | LATTE - alternative | yes |
 | summ_stat | calculate summary statistics | no |
 | verif | verification | only if --ffout is different from "out.nc" |
+| gridclimind | gridded climate indices | yes |
+| temporal_trend | temporal trends and field significance | yes |
 | pam | plot a map | png file |
 
 Post-processing (listed in order of application)
