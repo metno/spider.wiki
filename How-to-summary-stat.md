@@ -7,6 +7,7 @@ List of available options
 | freqdist | frequency distribution given thresholds and conditions |
 | wave_nrgx | energy distribution based on spatial scale decomposition through wavelets |
 | ellipsis | thresholding, object recognition, ellipsis matching |
+| gamma_parest | gamma distribution parameter estimation |
 
 Details on --summ_stat_fun (output in --ffout_summ_stat):
 
@@ -21,3 +22,5 @@ Details on --summ_stat_fun (output in --ffout_summ_stat):
    * Command line example:
 * ellipsis
    * Output is a RData file with the ellipsis and the date-times.
+* gamma_parest
+   * ./spider.r 2020-01-01T06 --date2 2020-01-31T06 --config_file test/gamma_parest.cfg
