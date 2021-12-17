@@ -26,7 +26,7 @@ Command line example:
 NOTE: in the current version, estvertprof works only for one timestep. If one needs to estimate the vertical profile for more than one timestep, then spider should be called several times, each time with a different date.
 
 
-Example of congif.ini:
+Example of config.ini:
 
 ```
 conf<-list(
