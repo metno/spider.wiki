@@ -14,6 +14,7 @@ Here is what spider can do for you:
 | verif | verification | only if --ffout is different from "out.nc" |
 | gridclimind | gridded climate indices | yes |
 | temporal_trend | temporal trends and field significance | yes |
+| estvertprof | estimation of vertical profile | yes |
 | pam | plot a map | png file |
 
 Post-processing (listed in order of application)
