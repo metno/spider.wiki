@@ -9,4 +9,4 @@ List of climate indices (`gridclimind_index`)
 | degree_days_sum | degree day sum (threshold `degday_r` and condition `degday_b`). note: degree_days_sum = temp - degday_r where condition is true. |
 | degree_days | count the number of days where the condition is true (threshold `degday_r` and condition `degday_b`) |
 | prcptot | total accumulated precipitation (threshold `prcptot_r` and condition `prcptot_b`) |
-| freq | count the number of occurrences, given threshold `freq_r` and condition `freq_b`. If `freq_r` is NA, then count NAs. |
+| freq | count the number of occurrences, given threshold `freq_r` and condition `freq_b`. If `freq_r` is NA, then count NAs. If `freq_as_perc` is TRUE, then the frequencies are returned as (freq / total * 100) |
