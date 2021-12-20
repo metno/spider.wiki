@@ -1,0 +1,1 @@
+see (gridclimind)[https://github.com/metno/spider/wiki/How-to-gridclimind]
