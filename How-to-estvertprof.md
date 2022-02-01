@@ -6,7 +6,7 @@ The linear vertical profile for variable T in the surroundings of the generic i-
 
 * T(z) = T0 + gamma * z
 
-where z is the elevation (m): T0 is a constant (e.g. temperature at z=0 m); gamma is the near-surface lapse rate (e.g. for temperature, units are degC/m).
+where z is the elevation (m): T0 is a constant (e.g. temperature at z=0 m a.m.s.l); gamma is the near-surface lapse rate (e.g. for temperature, units are degC/m).
 
 We summarize the algorithm used to estimate the linear profile in the surroundings of the generic i-th grid point is (see [spider_estvertprof_step1.r](https://github.com/metno/spider/blob/master/lib/spider_estvertprof_step1.r)):
 
