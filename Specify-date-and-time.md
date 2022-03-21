@@ -11,14 +11,14 @@ Specification of the input time period
 
 Ways to specify the time period (examples):
 
-* standard
+* standard (all hours from 1999-01-01 12:00 UTC to 2021-12-31 10:00 UTC)
   * `spider.r 1999-01-01T12 --date2 2021-12-31T10 --date.format "%Y-%m-%dT%H" --time_step 1 --time_unit hours ... `
-* select just some months within the specified interval
-  * `spider.r 1999-01-01T12 --date2 2021-12-31T10 --date.format "%Y-%m-%dT%H" --time_step 1 --time_unit days --date_filter_by_month 1 12 2 ...`
-* time sequence specified in an alternative way
-  * `spider.r 1999-01-01T12 --date2 none --date.format "%Y-%m-%dT%H" --time_step 1 --time_n_prev 12 ...`
-* time sequence specified in an alternative way again
-  * `spider.r 1999-01-01T12 --date2 none --date.format "%Y-%m-%dT%H" --time_step 1 --time_n_succ 12 ...`
+* select just some months within the specified interval (sequence of hours from 1999-01-01 12:00 UTC to 2021-12-31 10:00 UTC but only for January, December and February)
+  * `spider.r 1999-01-01T12 --date2 2021-12-31T10 --date.format "%Y-%m-%dT%H" --time_step 1 --time_unit hours --date_filter_by_month 1 12 2 ...`
+* time sequence specified in an alternative way (hours from 1999-01-01 01:00 UTC to 1999-01-01 12:00 UTC)
+  * `spider.r 1999-01-01T12 --date2 none --date.format "%Y-%m-%dT%H" --time_step 1 --time_n_prev 12 --time_unit hours ...`
+* time sequence specified in an alternative way again (hours from 1999-01-01 12:00 UTC to 1999-01-01 23:00 UTC)
+  * `spider.r 1999-01-01T12 --date2 none --date.format "%Y-%m-%dT%H" --time_step 1 --time_n_succ 12 --time_unit hours ...`
 * read the time sequence from the input netcdf file (assuming the user is specifying just one file)
   * `spider.r none --ffin_date.format "%Y-%m-%dT%H" ...`
 * read the time sequence from an input text file
