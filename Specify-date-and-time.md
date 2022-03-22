@@ -25,6 +25,9 @@ Ways to specify the time period (examples):
   * `spider.r none --ffin_date.format "%Y-%m-%dT%H"  --ffin_date.file file_with_dates.txt ...`
 * case of one time step per file, then specify a time sequence to build up the file names but ignore the timestamp in the file:
   * `spider.r 1999-01-01T12 --date2 2021-12-31T10 --date.format "%Y-%m-%dT%H" --time_step 1 --time_unit hours --one_timestep_for_file ...`
+* time sequence specified as a sequence of dates that is repeated every year (e.g. timestamps 1991-01-01 06:00 UTC, 1991-01-02 06:00 UTC ... 1991-01-30 06:00 UTC. Then, the same dates but for 1992, 1993, and so on. The last timestamps are for the same dates but for 2020)
+  * `spider.r 1991-01-15T06 --date2 2020-12-31T23 --date.format "%Y-%m-%dT%H" --time_step 1 --time_unit day --time_n_prev 15 --time_n_succ 16 ...` 
+
 
 
 Specification of the output time stamp(s)
