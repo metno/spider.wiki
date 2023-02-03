@@ -15,6 +15,7 @@ Here is what spider can do for you:
 | gridclimind | gridded climate indices | yes |
 | temporal_trend | temporal trends and field significance | yes |
 | estvertprof | estimation of vertical profile | yes |
+| return_level | return levels for specific years | no |
 | pam | plot a map | png file |
 
 Post-processing (listed in order of application)
