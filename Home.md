@@ -17,6 +17,7 @@ Here is what spider can do for you:
 | estvertprof | estimation of vertical profile | yes |
 | return_level | return levels for specific years | no |
 | pam | plot a map | png file |
+| zrq | Zhang et al. (2005) running quantile | RData |
 
 Post-processing (listed in order of application)
 -------------------------------------------------
