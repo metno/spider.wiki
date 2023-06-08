@@ -29,4 +29,8 @@ Inbase quantiles (i.e. the quantiles to use for days that are inside the base pe
 
 NOTE: climind uses inbase quantiles only for temperature and not for precipitation
 
-###
+### Thresholding
+It is possible to exclude some data from the elaboration with the flags `zrq_r` and `zrq_b` (e.g. use only precipitation data greater than 1 mm, `zrq_r=1` and `zrq_b="above="`
+
+### Perform elaboration only on some grid points
+It is possible to specify the grid points on which to perform elaborations, from grid point `zrq_m1` to `zrq_m2`
