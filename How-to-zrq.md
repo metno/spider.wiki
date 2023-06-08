@@ -26,3 +26,7 @@ This bias can be reduced if we apply the strategy suggested in the paper.
 Outbase quantiles (i.e. the quantiles to use for days that are outside the base period) are computed considering all data within the base period and the function `quantile(...,type=8,na.rm=T)`. For each quantile and day of a typical year, the output is one field (i.e. one value for each grid point that is valid for all years outside the base period).
 
 Inbase quantiles (i.e. the quantiles to use for days that are inside the base period) are computed for each day inside the base period (i.e. for a 30-year period, this is about 11000 days, one output file for each day), without using the data corresponding to the year of a specific day (i.e. for 1991-01-01 we will never use data of the 5 days 1990-12-30, 1990-12-31, 1991-01-01, 1991-01-02, 1991-01-03). Instead, we go through a loop of 29 iterations (if we use a 30-year base period), when for each iteration we replace the data of the year we can't use with the data of one of the remaining years within the base period and -again- the function `quantile(...,type=8,na.rm=T)`. For each quantile and day of the base period, the output are 29 fields (i.e. 29 values for each grid point). The climate index for that specific day (e.g. R99pFRAC, Precipitation fraction due to extremely wet days ( percentile) (%) for 1991-01-01) is the mean of the 29 climate indices we will get considering the 29 values obtained with this procedure.
+
+NOTE: climind uses inbase quantiles only for temperature and not for precipitation
+
+###
