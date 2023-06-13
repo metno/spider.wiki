@@ -16,3 +16,4 @@
 * [[How-to gridclimind]]
 * [[How-to temporal_trends]]
 * [[How-to zrq]]
+* [[How-to mask]]
